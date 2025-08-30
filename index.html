@@ -1,0 +1,350 @@
+!DOCTYPE html
+html lang=ja
+head
+    meta charset=UTF-8
+    meta name=viewport content=width=device-width, initial-scale=1.0
+    titleタンクトップ小隊 非公式ファンサイトtitle
+    script src=httpscdn.tailwindcss.comscript
+    link rel=stylesheet href=style.css
+head
+body class=bg-white min-h-screen flex flex-col
+
+    !-- Loading screen --
+    div id=loading-screen class=flex flex-col items-center justify-center
+        div class=bouncing-balls-container
+            !-- New circle elements --
+            div class=bouncing-balldiv
+            div class=bouncing-balldiv
+            div class=bouncing-balldiv
+            div class=bouncing-balldiv
+            div class=bouncing-balldiv
+            div class=bouncing-balldiv
+            div class=bouncing-balldiv
+            div class=bouncing-balldiv
+        div
+        p class=mt-4 text-lg text-gray-700 font-semibold読み込み中...p
+    div
+
+    !-- Fixed header --
+    header class=fixed top-0 left-0 right-0 z-50 bg-white shadow-md py-4 px-6 flex justify-between items-center
+        !-- Site title --
+        a href=# class=flex flex-col
+            h1 class=text-xl smtext-2xl font-extrabold text-blue-800
+                袖無小隊
+            h1
+            p class=mt-0.5 text-xs font-medium text-blue-600 hidden smblock非公式ファンサイトp
+        a
+        
+        !-- PC navigation menu --
+        nav class=hidden mdblock
+            ul class=flex space-x-6
+                lia href=#hajimeni class=text-gray-600 hovertext-blue-600 transition-colorsはじめにali
+                lia href=#whatis class=text-gray-600 hovertext-blue-600 transition-colorsタンクトップ小隊とはali
+                lia href=#members class=text-gray-600 hovertext-blue-600 transition-colorsメンバー紹介ali
+                lia href=#videos class=text-gray-600 hovertext-blue-600 transition-colorsおすすめ動画ali
+                lia href=#timeline class=text-gray-600 hovertext-blue-600 transition-colors年表ali
+            ul
+        nav
+        
+        !-- Mobile hamburger menu --
+        button id=menu-button class=mdhidden text-gray-600 hovertext-blue-600
+            svg class=w-6 h-6 fill=none stroke=currentColor viewBox=0 0 24 24 xmlns=httpwww.w3.org2000svg
+                path stroke-linecap=round stroke-linejoin=round stroke-width=2 d=M4 6h16M4 12h16m-7 6h7path
+            svg
+        button
+    header
+
+    !-- Mobile dropdown menu --
+    div id=mobile-menu class=fixed top-16 left-0 right-0 bg-white shadow-md z-40 hidden mdhidden
+        ul class=flex flex-col p-4 space-y-4 text-center
+            lia href=#hajimeni class=text-gray-600 hovertext-blue-600 transition-colors text-lg onclick=toggleMenu()はじめにali
+            lia href=#whatis class=text-gray-600 hovertext-blue-600 transition-colors text-lg onclick=toggleMenu()タンクトップ小隊とはali
+            lia href=#members class=text-gray-600 hovertext-blue-600 transition-colors text-lg onclick=toggleMenu()メンバー紹介ali
+            lia href=#videos class=text-gray-600 hovertext-blue-600 transition-colors text-lg onclick=toggleMenu()おすすめ動画ali
+            lia href=#timeline class=text-gray-600 hovertext-blue-600 transition-colors text-lg onclick=toggleMenu()年表ali
+        ul
+    div
+    
+    !-- Main visual --
+    section class=w-full mt-16 relative
+        img src=httpsplacehold.co1200x5003B82F6FFFFFFtext=タンクトップ小隊 alt=タンクトップ小隊のメインビジュアル class=hero-image w-full rounded-none object-cover style=height 500px;
+        !-- New title overlay --
+        div class=absolute inset-0 flex flex-col items-start justify-center pl-12 text-left z-10
+            div class=animate-title-fade-in text-white font-extrabold text-shadow-lg
+                h2 class=text-4xl smtext-5xl mdtext-6xl
+                    袖無小隊
+                h2
+                p class=text-lg smtext-xl font-medium mt-1
+                    タンクトップ小隊非公式ファンサイト
+                p
+            div
+        div
+    section
+
+    !-- Main content --
+    !-- Add horizontal padding to the entire main content area --
+    main class=w-full space-y-12 px-4 mdpx-12
+        
+        !-- Introduction --
+        section id=hajimeni class=heading-animation
+            div class=p-6 smp-8
+                h2 class=text-xl smtext-2xl font-bold text-gray-800 mb-4 border-b-2 border-blue-500 pb-2 heading-animation text-centerはじめにh2
+                p class=text-gray-700 leading-relaxed
+                    ようこそ、タンクトップ小隊の非公式ファンサイトへ！このサイトは、タンクトップ小隊の魅力をもっと知りたいというあなたのために作られました。メンバー紹介やおすすめ動画など、より深く小隊の世界を楽しむための情報を発信していきます。
+                    彼らの自由でゆるい雰囲気が好きな方、これからさらに詳しくなりたい方はぜひ楽しんでいってください。
+                p
+            div
+        section
+
+        !-- What is Tank Top Unit --
+        section id=whatis class=heading-animation
+            div class=p-6 smp-8
+                h2 class=text-xl smtext-2xl font-bold text-gray-800 mb-4 border-b-2 border-blue-500 pb-2 text-centerタンクトップ小隊とはh2
+                p class=text-gray-700 leading-relaxed
+                    タンクトップ小隊は、ユニークな企画と自由奔放なトークで人気を集める動画クリエイターグループです。主にYouTubeで活動しており、日常の出来事やゲーム実況、料理企画など、幅広いジャンルの動画を投稿しています。
+                    彼らの最大の魅力は、メンバー間の仲の良さと、飾らない等身大のキャラクター。まるで友達の会話を聞いているかのような、ゆるくて心地よい雰囲気が多くのファンを惹きつけています。
+                p
+            div
+        section
+
+        !-- Member introduction --
+        section id=members class=heading-animation
+            div class=p-6 smp-8
+                h2 class=text-xl smtext-2xl font-bold text-gray-800 mb-6 border-b-2 border-blue-500 pb-2 text-centerメンバー紹介h2
+                div class=grid grid-cols-1 mdgrid-cols-2 gap-8
+                    !-- Member A --
+                    div class=card-bg p-6 rounded-xl shadow-lg text-center
+                        img src=httpsplacehold.co120x1204B5563E5E7EBtext=メンバーA alt=メンバーAの画像 class=rounded-full w-28 h-28 object-cover mx-auto mb-4 border-4 border-white
+                        h3 class=text-lg font-semibold text-gray-800 mb-2メンバーAh3
+                        p class=text-gray-700 text-sm
+                            ここにメンバーAの簡単な紹介文を入れます。役割や性格、特技など、ファンが知りたい情報を書きましょう。例えば、「ツッコミ担当で、いつも冷静な判断で小隊を導くムードメーカー。実は料理が得意らしい？」といった内容も良いでしょう。
+                        p
+                    div
+                    !-- Member B --
+                    div class=card-bg p-6 rounded-xl shadow-lg text-center
+                        img src=httpsplacehold.co120x1204B5563E5E7EBtext=メンバーB alt=メンバーBの画像 class=rounded-full w-28 h-28 object-cover mx-auto mb-4 border-4 border-white
+                        h3 class=text-lg font-semibold text-gray-800 mb-2メンバーBh3
+                        p class=text-gray-700 text-sm
+                            ここにメンバーBの簡単な紹介文を入れます。例えば、「企画担当で、毎回斬新なアイデアで視聴者を驚かせる天才肌。時々見せる天然な一面が可愛いと評判。」のような記述も可能です。
+                        p
+                    div
+                div
+            div
+        section
+
+        !-- Recommended videos --
+        section id=videos class=heading-animation
+            div class=p-6 smp-8
+                h2 class=text-xl smtext-2xl font-bold text-gray-800 mb-6 border-b-2 border-blue-500 pb-2 text-centerおすすめ動画h2
+            div
+            
+            div id=video-carousel class=flex overflow-x-auto space-x-8 pb-4 px-6 smpx-8 hide-scrollbar
+                !-- Video cards --
+                a href=httpswww.youtube.comwatchv=lU59pv5eI64 class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsimg.youtube.comvilU59pv5eI64hqdefault.jpg alt=【ひぐらしのなく頃に】圭一vsレナ（まるで実写）４~尻隠し編~コメント有り class=w-full h-auto object-cover
+                a
+                a href=httpswww.youtube.comwatchv=UkR02tvzEQE class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsimg.youtube.comviUkR02tvzEQEhqdefault.jpg alt=お前らってさぁ… class=w-full h-auto object-cover
+                a
+                a href=httpswww.youtube.comwatchv=rVZjW_Yngi8 class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsimg.youtube.comvirVZjW_Yngi8hqdefault.jpg alt=【神回】大爆笑しながらひぐらしのなく頃にを実写化 class=w-full h-auto object-cover
+                a
+                a href=httpswww.youtube.comwatchv=8jTdXE-ax_c class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsimg.youtube.comvi8jTdXE-ax_chqdefault.jpg alt=【実写版】絶望的な状況でのドッジボール実写化 class=w-full h-auto object-cover
+                a
+                a href=httpswww.youtube.comwatchv=qy1-oYAmtA4 class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsimg.youtube.comviqy1-oYAmtA4hqdefault.jpg alt=【実写版】本気でひぐらしのなく頃にの鬼ごっこを実写化してみた class=w-full h-auto object-cover
+                a
+                a href=httpswww.youtube.comwatchv=ynapxtjkVHI class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsimg.youtube.comviynapxtjkVHIhqdefault.jpg alt=【ひぐらしのなく頃に】圭一vsレナ（まるで実写）３ class=w-full h-auto object-cover
+                a
+                a href=httpswww.youtube.comwatchv=dQw4w9WgXcQ class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsplacehold.co400x225A5B4FCfffffftext=動画サムネイル2 alt=おすすめ動画 2 class=w-full h-auto object-cover
+                a
+                a href=httpswww.youtube.comwatchv=dQw4w9WgXcQ class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsplacehold.co400x225A5B4FCfffffftext=動画サムネイル3 alt=おすすめ動画 3 class=w-full h-auto object-cover
+                a
+                a href=httpswww.youtube.comwatchv=dQw4w9WgXcQ class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsplacehold.co400x225A5B4FCfffffftext=動画サムネイル4 alt=おすすめ動画 4 class=w-full h-auto object-cover
+                a
+                a href=httpswww.youtube.comwatchv=dQw4w9WgXcQ class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsplacehold.co400x225A5B4FCfffffftext=動画サムネイル5 alt=おすすめ動画 5 class=w-full h-auto object-cover
+                a
+                !-- Duplicated content for seamless looping --
+                a href=httpswww.youtube.comwatchv=lU59pv5eI64 class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsimg.youtube.comvilU59pv5eI64hqdefault.jpg alt=【ひぐらしのなく頃に】圭一vsレナ（まるで実写）４~尻隠し編~コメント有り class=w-full h-auto object-cover
+                a
+                a href=httpswww.youtube.comwatchv=UkR02tvzEQE class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsimg.youtube.comviUkR02tvzEQEhqdefault.jpg alt=お前らってさぁ… class=w-full h-auto object-cover
+                a
+                a href=httpswww.youtube.comwatchv=rVZjW_Yngi8 class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsimg.youtube.comvirVZjW_Yngi8hqdefault.jpg alt=【神回】大爆笑しながらひぐらしのなく頃にを実写化 class=w-full h-auto object-cover
+                a
+                a href=httpswww.youtube.comwatchv=8jTdXE-ax_c class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsimg.youtube.comvi8jTdXE-ax_chqdefault.jpg alt=【実写版】絶望的な状況でのドッジボール実写化 class=w-full h-auto object-cover
+                a
+                a href=httpswww.youtube.comwatchv=qy1-oYAmtA4 class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsimg.youtube.comviqy1-oYAmtA4hqdefault.jpg alt=【実写版】本気でひぐらしのなく頃にの鬼ごっこを実写化してみた class=w-full h-auto object-cover
+                a
+                a href=httpswww.youtube.comwatchv=ynapxtjkVHI class=relative w-80 flex-shrink-0 rounded-xl overflow-hidden shadow-lg transform transition-transform duration-300 hoverscale-105 video-card-hover
+                    img src=httpsimg.youtube.comviynapxtjkVHIhqdefault.jpg alt=【ひぐらしのなく頃に】圭一vsレナ（まるで実写）３ class=w-full h-auto object-cover
+                a
+            div
+        section
+
+        !-- Timeline section --
+        section id=timeline class=heading-animation
+            div class=p-6 smp-8
+                h2 class=text-xl smtext-2xl font-bold text-gray-800 mb-6 border-b-2 border-blue-500 pb-2 text-center年表h2
+                p class=text-center text-gray-600 mb-4年表の項目をクリックすると、詳細が表示されます。p
+
+                div class=timeline-container
+                    !-- 2018 timeline --
+                    div
+                        h3 class=text-xl font-bold text-gray-800 year-title mb-4 onclick=toggleTimeline('year-2018')
+                            2018 ▼
+                        h3
+                        div id=year-2018 class=timeline-content
+                            div class=timeline-item
+                                p class=text-gray-700 font-semibold text-lg10月p
+                                p class=text-gray-600 mt-1動画投稿を開始。最初の動画が投稿され、伝説の始まりとなる。p
+                            div
+                        div
+                    div
+
+                    !-- 2019 timeline --
+                    div
+                        h3 class=text-xl font-bold text-gray-800 year-title mb-4 onclick=toggleTimeline('year-2019')
+                            2019 ▼
+                        h3
+                        div id=year-2019 class=timeline-content
+                            div class=timeline-item
+                                p class=text-gray-700 font-semibold text-lg4月p
+                                p class=text-gray-600 mt-1チャンネル登録者数1万人を突破。ファンとの交流が活発化。p
+                            div
+                            div class=timeline-item
+                                p class=text-gray-700 font-semibold text-lg8月p
+                                p class=text-gray-600 mt-1初の長期シリーズ企画「〇〇生活」がスタート。多くの視聴者を魅了する。p
+                            div
+                        div
+                    div
+
+                    !-- 2020 timeline --
+                    div
+                        h3 class=text-xl font-bold text-gray-800 year-title mb-4 onclick=toggleTimeline('year-2020')
+                            2020 ▼
+                        h3
+                        div id=year-2020 class=timeline-content
+                            div class=timeline-item
+                                p class=text-gray-700 font-semibold text-lg3月p
+                                p class=text-gray-600 mt-1記念すべき100本目の動画を投稿。特別な編集でファンを喜ばせた。p
+                            div
+                        div
+                    div
+
+                    !-- 2021 timeline --
+                    div
+                        h3 class=text-xl font-bold text-gray-800 year-title mb-4 onclick=toggleTimeline('year-2021')
+                            2021 ▼
+                        h3
+                        div id=year-2021 class=timeline-content
+                            div class=timeline-item
+                                p class=text-gray-700 font-semibold text-lg7月p
+                                p class=text-gray-600 mt-1ライブ配信を開始。ファンとのリアルタイムでの交流が人気に。p
+                            div
+                        div
+                    div
+                div
+            div
+        section
+    main
+    
+    !-- Footer --
+    footer class=w-full text-center py-8 mt-12 text-gray-500 text-sm border-t border-gray-300
+        p class=mt-2このサイトは「タンクトップ小隊」の非公式ファンサイトです。p
+        p&copy; 2024 Unofficial Fan Site.p
+    footer
+
+    script
+        document.addEventListener('DOMContentLoaded', () = {
+            const loadingScreen = document.getElementById('loading-screen');
+             Hide the loading screen when the page content is fully loaded
+            window.addEventListener('load', () = {
+                loadingScreen.style.opacity = '0';
+                setTimeout(() = {
+                    loadingScreen.classList.add('hidden');
+                }, 500);  Hide after fade out
+            });
+
+             Start animation when elements become visible using IntersectionObserver
+            const animatedElements = document.querySelectorAll('.heading-animation');
+            const observerOptions = {
+                root null,
+                rootMargin '0px',
+                threshold 0.1  Trigger when 10% is visible
+            };
+
+            const observer = new IntersectionObserver((entries, observer) = {
+                entries.forEach(entry = {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            animatedElements.forEach(element = {
+                observer.observe(element);
+            });
+
+             Automate and loop horizontal scroll
+            const videoCarousel = document.getElementById('video-carousel');
+            const scrollSpeed = 0.375;  Scroll speed
+            let isPaused = false;
+            
+             New variable to track precise scroll position
+            let currentScrollPosition = 0;
+
+            const autoScroll = () = {
+                if (!isPaused) {
+                     Update precise scroll position
+                    currentScrollPosition += scrollSpeed;
+                    
+                     Reset for seamless loop
+                    const contentWidth = videoCarousel.scrollWidth  2;
+                    
+                    if (currentScrollPosition = contentWidth) {
+                        currentScrollPosition = 0;
+                    }
+                    
+                     Apply scroll position to the element
+                    videoCarousel.scrollLeft = Math.floor(currentScrollPosition);
+                }
+                
+                requestAnimationFrame(autoScroll);
+            };
+
+             Pause auto-scroll when user scrolls with the mouse
+            videoCarousel.addEventListener('mouseenter', () = isPaused = true);
+            videoCarousel.addEventListener('mouseleave', () = isPaused = false);
+            
+             Start the infinite loop animation
+            requestAnimationFrame(autoScroll);
+        });
+
+        function toggleTimeline(id) {
+            const element = document.getElementById(id);
+            element.classList.toggle('active');
+        }
+
+        const menuButton = document.getElementById('menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        menuButton.addEventListener('click', toggleMenu);
+    script
+body
+html
